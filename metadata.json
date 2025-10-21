@@ -1,0 +1,8 @@
+{
+  "name": "🇲🇽 Selfies que dan vida",
+  "description": "Apoya a las familias afectadas por las inundaciones en el norte de Veracruz. Sube tu selfie, agrega un marco solidario y compártela para difundir el mensaje. También puedes donar directamente a la Cruz Roja Mexicana.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
